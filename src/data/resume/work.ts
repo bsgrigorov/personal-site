@@ -13,7 +13,8 @@ const work: JobData[] = [
       'Built shift-left pipelines and infrastructure scanning (KICS, Trivy).',
       'Led MetaMask browser extension release work: RAPID designs, threat modeling, production keyless store submission and monitoring.',
       'AI-assisted service onboarding automation (app code, pipelines, deploy manifests, integrations); decreased rollout from weeks to < 1 day.',
-      'Delivered Node.js Lambdas for wallet operations (transactions, claims, swaps); security hardening as scale grew.',
+      'Delivered Node.js Lambdas for wallet operations (transactions, claims, swaps); security hardening, threat analysis, and incident response.',
+      'Built Go Kubernetes operator on EKS for automated snapshots and lifecycle of RPC clients.',
     ],
   },
   {
@@ -25,7 +26,8 @@ const work: JobData[] = [
     endDate: '2024-02-01',
     highlights: [
       'Sole DevOps engineer for a 10-person web3 startup supporting Synapse Protocol.',
-      'Designed and deployed infrastructure with Terraform Cloud on GCP; managed GKE, Helm, Teleport, and GitHub Actions.',
+      'Designed and deployed infrastructure with Terraform Cloud on GCP; managed GKE, Helm, and GitHub Actions.',
+      'Deployed ephemeral auth and privileged access (Teleport) for production access.',
       'Owned security, monitoring, alerting, backups, upgrades, and scaling.',
       'Deployed and maintained EVM RPC nodes.',
       'Primary owner for DevOps integrations and production support.',

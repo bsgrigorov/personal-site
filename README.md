@@ -158,7 +158,7 @@ personal-site/
 │   └── ...
 ├── src/
 │   ├── components/         # Reusable React components
-│   ├── data/               # Site content (TypeScript)
+│   ├── data/               # Site content (TypeScript) — canonical for bgrigorov.com UI
 │   │   ├── resume/         # Work experience, education
 │   │   ├── skills.ts       # Skills data
 │   │   └── ...
@@ -169,6 +169,10 @@ personal-site/
 ```
 
 See [NEXTJS_MIGRATION.md](./docs/NEXTJS_MIGRATION.md) for detailed architecture documentation.
+
+### Career content sync
+
+Resume and LinkedIn drafting live in the KB at `kb-projects/projects/job-search/resume/data/` (`resume-full.yaml`, `linkedin-paste.md`, `website-bgrigorov-com.yaml`). After lane resume edits, update `src/data/resume/work.ts`, `about.ts`, and `config.ts` to match, then deploy.
 
 ## 🔍 Features
 
