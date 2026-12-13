@@ -23,7 +23,7 @@ const data: Certification[] = [
     label: 'CKAD: Certified Kubernetes Application Developer',
     link: 'https://www.credly.com/badges/7f3c1b1a-4bf8-4361-9f61-168f6c1b5ff2/public_url',
     image: '/images/certifications/ckad-certified-kubernetes-application-developer.png',
-    date: '2022-02-01',
+    date: '2026-12-12',
   },
   {
     label: 'AWS Certified Solutions Architect - Associate',
